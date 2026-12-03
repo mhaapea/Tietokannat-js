@@ -2,5 +2,3 @@ node_modules/
 postman/
 .postman/
 bin/
-package-lock.json
-package.json
