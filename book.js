@@ -23,6 +23,5 @@ function addBook(id, title, author, isbn) {
 getAllBooks();
 getOneBook(1);
 addBook(4, "Kirja-4", "Matti", "456789");
-/*
-    Käytin book.bookArray this. sijasta koska tällä testit toimii
-*/
+
+// Käytin book.bookArray this. sijasta koska tällä testit toimii
